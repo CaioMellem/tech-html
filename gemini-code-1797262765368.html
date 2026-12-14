@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Ofertas de Tech e Ferramentas | Achados do Mestre Ofertas</title>
-  <meta name="description" content="Entre grátis no grupo VIP de Tech do Achados do Mestre Ofertas: teclados gamer, fones de ouvido, furadeiras e eletrônicos." />
+  <meta name="description" content="Entre grátis no grupo VIP de Tech do Achados do Mestre Ofertas: teclados gamer, fones de ouvido, furadeiras e eletrônicos na Amazon e Mercado Livre." />
   <meta name="theme-color" content="#081D40" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://achados-do-mestre.vercel.app/tech" />
@@ -26,9 +26,8 @@
       --amarelo-marca: #FFC700;
       --amarelo-hover: #FFD43B;
       --verde-zap: #25D366;
-      --zap-header: #075E54;
-      --zap-bg: #EFEAE2;
       --fundo-pagina: #F2F5FA;
+      --fundo-zap: #EFEAE2;
       --branco: #FFFFFF;
       --texto-escuro: #0F172A;
       --texto-medio: #475569;
@@ -156,11 +155,11 @@
 
     .hero-image-box {
       width: 100%;
-      height: clamp(150px, 24vh, 215px);
+      height: clamp(155px, 25vh, 220px);
       background: radial-gradient(circle, #FFFFFF 50%, #E8EFFA 100%);
       border-radius: 14px;
       overflow: hidden;
-      margin-bottom: 10px;
+      margin-bottom: 11px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -186,7 +185,7 @@
     }
 
     .hero-img-fallback span {
-      font-size: 38px;
+      font-size: 40px;
       margin-bottom: 4px;
     }
 
@@ -208,7 +207,7 @@
       font-weight: 500;
       line-height: 1.38;
       color: #E2E8F0;
-      margin-bottom: 12px;
+      margin-bottom: 13px;
     }
 
     .btn-cta-primary {
@@ -260,7 +259,7 @@
     }
 
     .hero-benefits-line {
-      margin-top: 8px;
+      margin-top: 9px;
       font-size: 11px;
       font-weight: 600;
       color: #CBD5E1;
@@ -270,8 +269,14 @@
       padding: 20px 16px 28px;
     }
 
+    /* Seção de Prints Reais do Grupo */
     .prints-section {
-      margin-bottom: 20px;
+      background-color: var(--branco);
+      border: 1.5px solid var(--borda-suave);
+      border-radius: 20px;
+      padding: 16px 14px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
     }
 
     .section-header {
@@ -280,10 +285,9 @@
     }
 
     .section-header h2 {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--azul-escuro);
-      letter-spacing: -0.3px;
     }
 
     .section-header p {
@@ -292,94 +296,73 @@
       margin-top: 2px;
     }
 
-    .prints-carousel {
-      display: flex;
-      gap: 12px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 4px 2px 10px;
-      scrollbar-width: none;
+    .prints-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
     }
 
-    .prints-carousel::-webkit-scrollbar {
-      display: none;
-    }
-
-    .print-phone-card {
-      flex: 0 0 78%;
-      max-width: 290px;
-      scroll-snap-align: center;
-      background-color: var(--zap-bg);
-      border: 2px solid var(--borda-suave);
-      border-radius: 18px;
+    .print-frame {
+      background-color: var(--fundo-zap);
+      border: 1px solid #D5CEC2;
+      border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .print-zap-topbar {
-      background-color: var(--zap-header);
-      color: var(--branco);
-      padding: 8px 11px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .print-zap-topbar span.tag-print {
-      background: rgba(255, 255, 255, 0.16);
-      padding: 2px 7px;
-      border-radius: 999px;
-      font-size: 9.5px;
-      font-weight: 700;
-    }
-
-    .print-img-wrapper {
-      padding: 10px;
+      aspect-ratio: 9 / 15;
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 270px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
     }
 
-    .print-img-wrapper img {
+    .print-frame img {
       width: 100%;
-      height: auto;
-      max-height: 360px;
-      object-fit: contain;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      height: 100%;
+      object-fit: cover;
       display: block;
     }
 
-    .print-fallback-bubble {
-      background-color: var(--branco);
-      border-radius: 12px;
-      padding: 14px 12px;
+    .print-fallback {
+      padding: 12px;
       text-align: center;
-      font-size: 12px;
-      color: var(--texto-medio);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-      width: 100%;
-    }
-
-    .print-fallback-bubble strong {
-      display: block;
       color: var(--azul-escuro);
-      margin-bottom: 4px;
-    }
-
-    .swipe-hint {
-      text-align: center;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
-      color: var(--azul-medio);
-      margin-top: 2px;
     }
 
+    .print-fallback span {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 6px;
+    }
+
+    .btn-cta-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      background-color: var(--azul-marca);
+      color: var(--branco);
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: background-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .btn-cta-secondary:hover,
+    .btn-cta-secondary:focus-visible {
+      background-color: var(--azul-escuro);
+    }
+
+    .btn-cta-secondary:active {
+      transform: scale(0.98);
+    }
+
+    /* Card de Confiança */
     .trust-card {
       background-color: var(--branco);
       border: 1.5px solid var(--borda-suave);
@@ -469,13 +452,14 @@
       .top-brand { margin-bottom: 6px; }
       .hero-card { padding: 10px 12px 12px; }
       .offer-badge { margin-bottom: 6px; padding: 4px 10px; }
-      .hero-image-box { height: 140px; margin-bottom: 8px; }
+      .hero-image-box { height: 142px; margin-bottom: 8px; }
       .hero-title { font-size: 19px; margin-bottom: 4px; }
       .hero-subtitle { font-size: 12.5px; margin-bottom: 9px; }
       .btn-cta-primary { min-height: 48px; padding: 12px 14px; font-size: 13.5px; }
     }
   </style>
 
+  <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YPHHKSTN3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -493,7 +477,7 @@
       <div class="top-brand">
         <div class="brand-info">
           <div class="brand-mini-avatar">
-            <img src="IMAGEM_MASCOTE.png" alt="Mestre da Pechincha" onerror="this.outerHTML='<span>🎩</span>'" />
+            <img src="foto-tech.jpg" alt="Foto do Grupo Tech e Ferramentas" onerror="this.outerHTML='<span>🎮</span>'" />
           </div>
           <span class="brand-name">Achados do <span>Mestre Ofertas</span></span>
         </div>
@@ -504,7 +488,6 @@
         <div class="offer-badge">🔥 Oferta Tech • Estoque Limitado</div>
 
         <div class="hero-image-box">
-          <!-- TROQUE AQUI: Foto da capa do produto de Tech -->
           <img
             src="IMAGEM_TECH.jpg"
             alt="Oferta de Tech e Eletrônicos - Achados do Mestre Ofertas"
@@ -542,76 +525,53 @@
   <main class="main-content">
     <div class="container">
 
-      <!-- SEÇÃO DE PRINTS REAIS DO GRUPO (RECORTADOS SEM NÚMEROS OU MEMBROS) -->
-      <section class="prints-section" aria-labelledby="titulo-prints">
+      <!-- PRINTS REAIS DE OFERTAS DO GRUPO TECH -->
+      <section class="prints-section" aria-label="Ofertas reais enviadas no grupo de Tech e Ferramentas">
         <div class="section-header">
-          <h2 id="titulo-prints">Veja o que já postamos no grupo</h2>
-          <p>Prints reais das ofertas enviadas para os membros</p>
+          <h2>🔥 Veja o que já rolou no grupo</h2>
+          <p>Prints reais das promoções de periféricos, fones e ferramentas</p>
         </div>
 
-        <div class="prints-carousel">
-          <article class="print-phone-card">
-            <div class="print-zap-topbar">
-              <span>🎩 Achados do Mestre</span>
-              <span class="tag-print">Print Real</span>
-            </div>
-            <div class="print-img-wrapper">
-              <!-- TROQUE AQUI: Suba print-tech-1.jpg recortado (sem barra de participantes) -->
-              <img
-                src="print-tech-1.jpg"
-                alt="Print real de oferta de teclado gamer postada no grupo"
-                loading="lazy"
-                decoding="async"
-                onerror="this.outerHTML='<div class=\'print-fallback-bubble\'><strong>Oferta Real #1</strong>Suba o arquivo <code>print-tech-1.jpg</code> no GitHub (recortado sem números).</div>'"
-              />
-            </div>
-          </article>
-
-          <article class="print-phone-card">
-            <div class="print-zap-topbar">
-              <span>🎩 Achados do Mestre</span>
-              <span class="tag-print">Print Real</span>
-            </div>
-            <div class="print-img-wrapper">
-              <!-- TROQUE AQUI: Suba print-tech-2.jpg recortado (sem barra de participantes) -->
-              <img
-                src="print-tech-2.jpg"
-                alt="Print real de oferta de fone de ouvido postada no grupo"
-                loading="lazy"
-                decoding="async"
-                onerror="this.outerHTML='<div class=\'print-fallback-bubble\'><strong>Oferta Real #2</strong>Suba o arquivo <code>print-tech-2.jpg</code> no GitHub (recortado sem números).</div>'"
-              />
-            </div>
-          </article>
-
-          <article class="print-phone-card">
-            <div class="print-zap-topbar">
-              <span>🎩 Achados do Mestre</span>
-              <span class="tag-print">Print Real</span>
-            </div>
-            <div class="print-img-wrapper">
-              <!-- TROQUE AQUI: Suba print-tech-3.jpg recortado (sem barra de participantes) -->
-              <img
-                src="print-tech-3.jpg"
-                alt="Print real de oferta de furadeira postada no grupo"
-                loading="lazy"
-                decoding="async"
-                onerror="this.outerHTML='<div class=\'print-fallback-bubble\'><strong>Oferta Real #3</strong>Suba o arquivo <code>print-tech-3.jpg</code> no GitHub (recortado sem números).</div>'"
-              />
-            </div>
-          </article>
+        <div class="prints-grid">
+          <div class="print-frame">
+            <img
+              src="print-tech-1.jpg"
+              alt="Print real de oferta tech no grupo"
+              loading="lazy"
+              decoding="async"
+              onerror="this.outerHTML='<div class=\'print-fallback\'><span>🎧</span>Print Oferta #1<br><small>(print-tech-1.jpg)</small></div>'"
+            />
+          </div>
+          <div class="print-frame">
+            <img
+              src="print-tech-2.jpg"
+              alt="Print real de oferta de ferramentas no grupo"
+              loading="lazy"
+              decoding="async"
+              onerror="this.outerHTML='<div class=\'print-fallback\'><span>⌨️</span>Print Oferta #2<br><small>(print-tech-2.jpg)</small></div>'"
+            />
+          </div>
         </div>
-        <p class="swipe-hint">← Arraste para o lado para ver mais prints →</p>
+
+        <a
+          href="https://chat.whatsapp.com/JuCVuaVCjak6rQN6pIpIJU"
+          target="_blank"
+          rel="noopener"
+          class="btn-cta-secondary"
+          data-track="tech_prints"
+        >
+          <span>Quero receber ofertas assim no WhatsApp →</span>
+        </a>
       </section>
 
       <section class="trust-card" aria-label="Sobre o grupo de Tech">
         <div class="mascot-frame">
           <img
-            src="IMAGEM_MASCOTE.png"
-            alt="Mascote Mestre da Pechincha"
+            src="foto-tech.jpg"
+            alt="Foto do Grupo Tech e Ferramentas"
             loading="lazy"
             decoding="async"
-            onerror="this.outerHTML='<svg viewBox=\'0 0 100 100\' width=\'68\' height=\'68\'><circle cx=\'50\' cy=\'58\' r=\'24\' fill=\'#FDE68A\'/><path d=\'M28 62 Q50 96 72 62 Q66 88 50 90 Q34 88 28 62 Z\' fill=\'#FFFFFF\'/><ellipse cx=\'50\' cy=\'34\' rx=\'34\' ry=\'8\' fill=\'#1E293B\'/><path d=\'M30 34 L34 14 Q50 10 66 14 L70 34 Z\' fill=\'#1E293B\'/><rect x=\'31\' y=\'29\' width=\'38\' height=\'4\' fill=\'#FFC700\'/><circle cx=\'41\' cy=\'50\' r=\'6\' fill=\'none\' stroke=\'#0F172A\' stroke-width=\'2.5\'/><circle cx=\'59\' cy=\'50\' r=\'6\' fill=\'none\' stroke=\'#0F172A\' stroke-width=\'2.5\'/><line x1=\'47\' y1=\'50\' x2=\'53\' y2=\'50\' stroke=\'#0F172A\' stroke-width=\'2.5\'/></svg>'"
+            onerror="this.outerHTML='<span style=\'font-size:36px\'>🎮</span>'"
           />
         </div>
 
@@ -623,7 +583,7 @@
         <div class="benefits-pills">
           <span class="benefit-pill">✓ Amazon Oficial</span>
           <span class="benefit-pill">✓ Mercado Livre</span>
-          <span class="benefit-pill">✓ Grupo Silencioso</span>
+          <span class="benefit-pill">✓ Grupo Silencioso (só ofertas)</span>
         </div>
 
         <a
@@ -634,4 +594,34 @@
           data-track="tech_rodape"
         >
           <span class="whatsapp-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0
+            <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2.036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/></svg>
+          </span>
+          <span>Quero entrar no grupo VIP grátis</span>
+        </a>
+      </section>
+
+      <aside class="affiliate-disclaimer">
+        <strong>Aviso de Transparência:</strong> Como associados da Amazon e afiliados do Mercado Livre, podemos receber comissão por compras qualificadas feitas através dos links divulgados nos grupos, sem custo adicional para você. Os preços e estoques são definidos pelas lojas oficiais e podem mudar a qualquer momento.
+      </aside>
+
+      <footer class="footer">
+        <p>© 2026 Achados do Mestre Ofertas • Todos os direitos reservados.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('[data-track]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var origem = this.getAttribute('data-track');
+        if (typeof gtag === 'function') {
+          gtag('event', 'click_whatsapp', { event_category: 'conversao', event_label: origem });
+        }
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', { content_name: origem, content_category: 'Tech' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
